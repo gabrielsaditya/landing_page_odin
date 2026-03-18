@@ -1,178 +1,194 @@
 * {
-    margin: 0;
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: "Roboto";
-    font-size: 18px;
+
+body{
+    font-family: "Roboto", sans-serif;
 }
 
-.hero__navbar{
-    padding: 25px 100px;
-    display: flex;
-    justify-content: space-between;
-    background-color: #1f2937;
-}
-
-.hero__logo{
-    color: #F9FAF8;
-    font-size: 24px;
-}
-
-
-.hero__content{
-    padding: 100px;
+.header__container{
+    background-color: #1F2937;
     height: 75vh;
-    background-color: #1f2937;
+    overflow: scroll;
 }
 
-.hero__navbar-link ul li{
+.header__logo {
+    font-size: 24px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.header__container-navbar{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+    align-items: center;
+}
+
+/* 2. Header lInks  */
+.header__links ul li{
     list-style: none;
-    padding-left: 0;
-    color: #E5E7EB;
+    color: #F9FAF8;
+    font-weight: 300;
     font-size: 18px;
 }
 
-.hero__navbar-link ul{
+
+.header__links ul{
     display: flex;
-    gap: 12px;
-}
-
-
-/* hero content */
-
-.hero__content{
-    display: flex;
-    justify-content: space-between;
     gap: 20px;
-
 }
 
-.hero__content-left{
-    flex-basis: 50%;
-}
-
-.hero__content-right{
-    flex-basis: 50%;
-    background-color: #F9FAF8;
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-}
-
-.hero__content-left-title{
-    font-size: 48px;
+/*3. Hero section on header*/
+.hero__container{
+    display: flex;
+    
+    padding: 100px 100px;
     color: #F9FAF8;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+
+.hero__left{
+    flex:1;
+}
+.hero__title{
+    font-size: 48px;
     font-weight: 900;
     margin-bottom: 12px;
 }
-
-.hero__content-left-description{
-    color: #E5E7EB;
+.hero__description{
+    font-size: 18px;
     margin-bottom: 12px;
 }
-
-.hero__content-left-button{
-    background-color: #3882F6;
-    color: #F9FAF8;
+.hero__button{
+    color:#F9FAF8;
+    background-color: #3882f6;
     font-weight: 900;
     padding: 8px 16px;
     border-radius: 8px;
-
+    border: none;
 }
 
+.hero__right {
+    flex: 1;
+    background-color: grey;
+    /* HAPUS height: 100% */
+    /* HAPUS display: flex dan align-items: center (kecuali ada isinya) */
+    background-image: url(assets/image_cat.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    
+    /* TAMBAHKAN min-height agar gambar terlihat jika teks kiri terlalu pendek */
+    min-height: 300px; 
+}
 
-/*information section*/
-
+/*5. Section Information*/
 .information{
-    padding: 100px;
+    background-color: #F9FAF8;
     text-align: center;
+    padding: 100px;
+
 }
 
 .information__title{
+    margin-bottom: 100px;
     font-size: 36px;
-    color: #1f2937;
-    font-weight: 900;
-    margin-bottom: 12px;
+    color: #1F2937;
+    font-weight: 300;
 }
-
-.information-cards{
+.information__cards{
     display: flex;
-    gap: 12px;
+    gap: 25px;
     justify-content: center;
-    padding: 100px;
-
 }
-.information-card{
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.information-card-border{
-    height: 200px;
-    border-style: solid;
-    border-width: 6px;
+.information__card{
+    flex: 1;
+    border: 2px solid blue;
     border-radius: 8px;
-    border-color: #3882F6;
+    min-width: 100px;
+    max-width: 300px;
+    min-height: 100px;
+    max-height: 300px;
+}
+
+.card__image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card__description{
+    font-size: 18px;
+    font-weight: 300;
+    font-style: italic;
 
 }
 
+/*6. Quote section*/
+.quote__container{
+    padding: 100px;
+    background-color: #E5E7EB;
 
-/*Quotes section*/
-
-.quotes{
-    background-color: #eee;
-    padding: 200px;
-    text-align: justify;
 }
 
-.quotes__content{
+.quote__description{
     font-size: 36px;
-    color: #1f2937;
+    font-style: italic;
+    color: #1F2937;
     font-weight: 300;
-    margin-bottom: 8px;
+    margin-bottom: 25px;
 }
-.quotes__source{
+
+.quote__source{
     text-align: right;
-
+    font-size: 18px;
 }
 
-.cta{
+/*7. CTA Section*/
+.cta__container{
     padding: 100px;
 }
 
-.cta__container{
+.cta__box{
     display: flex;
-    justify-content: space-around;
     align-items: center;
-    background-color: #3882F6;
-    color: #E5E7EB;
-    padding: 50px;
+    gap: 50px;
+    background-color: #3882f6;
     border-radius: 8px;
-}
-
-.cta__title{
-    font-weight: 900;
-    margin-bottom: 12px;
-}
-.cta__description{
-    font-weight: 300;
-}
-
-.cta__right-button{
-    padding: 12px 24px;
-    border: 2px solid #E5E7EB;
-    background-color: #3882F6;
     color: #E5E7EB;
-    font-weight: 900;
-    border-radius: 8px;
-    font-size: 20px;
+    padding: 100px;
+    font-size: 24px;
+    justify-content: space-around;
+
 }
 
-.footer {
-    padding: 25px 100px;
+.cta__button{
+    padding: 8px 16px;
+    border: 2px solid white;
+    color: #E5E7EB;
+    border-radius: 8px;
+    background-color: #3882f6;
+    font-size: 18px;
+}
+
+/* footer */
+.footer__container{
+    background-color: #1F2937;
     text-align: center;
-    color: #E5E7EB;
-    background-color: #1f2937;
+    color: white;
+    padding: 20px;
+}
+
+.footer__container p{
+    font-size: 20px;
 }

@@ -3,100 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page</title>
+    <title>Landing Page Odin</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="hero">
-        <div class="hero__navbar">       
-            <h2 class="hero__logo">Header Logo</h2>
-
-            <nav class="hero__navbar-link">
-            <ul>
-                <li>header link one</li>
-                <li>header link two</li>
-                <li>header link three</li>
-            </ul>
-            </nav>
-        </div>
-
-        <div class="hero__content">
-            <div class="hero__content-left">
-                <h1 class="hero__content-left-title">This Website is Awesome</h1>
-                <p class="hero__content-left-description">This website has some subtext that goes here under the main title. It's a smaller font and the color is lower contrast.</p>
-                <button class="hero__content-left-button">Sign up</button>
+    <header class="header__container">
+        <nav class="header__container-navbar">
+            <div class="header__logo">
+                Catto Futurano
             </div>
-            <div class="hero__content-right">   
+            <div class="header__links">
+                <ul>
+                    <li>header link one</li>
+                    <li>header link two</li>
+                    <li>header link three</li>
+                </ul>
             </div>
+        </nav>
+
+        <div class="hero__container">
+            <div class="hero__left">
+                <h1 class="hero__title">Future Cat !</h1>
+                <p class="hero__description">"Explore the intersection of nature and technology. Our feline companions are designed for the modern world, combining timeless grace with futuristic capabilities."</p>
+                <button class="hero__button">Sign Up</button>
+            </div>
+            <div class="hero__right"></div>
         </div>
     </header>
 
     <section class="information">
-        <h2 class="information__title">Some Random Information</h2>
-        <div class="information-cards">
-
-            <div class="information-card">
-                <div class="information-card-border"></div>
-                <p class="information-card-description">
-                    this is is some subtext under an illustration or image
-                </p>
+        <h2 class="information__title">
+            Cat Variety
+        </h2>
+        <div class="information__cards">
+            <div class="information__card">
+                <img class="card__image" src="assets/card-1.jpeg" alt="cat_1">
+                <h3 class="card__description">Kitten</h3>
             </div>
 
-            <div class="information-card">
-                <div class="information-card-border"></div>
-                <p class="information-card-description">
-                    this is is some subtext under an illustration or image
-                </p>
+            <div class="information__card">
+                <img class="card__image" src="assets/card-2.jpeg" alt="cat_2">
+                <h3 class="card__description">Cat Black</h3>
             </div>
 
-            <div class="information-card">
-                <div class="information-card-border"></div>
-                <p class="information-card-description">
-                    this is is some subtext under an illustration or image
-                </p>
+            <div class="information__card">
+                <img class="card__image" src="assets/card-3.jpeg" alt="cat_3">
+                <h3 class="card__description">Kucing Oren</h3>
             </div>
 
-            <div class="information-card">
-                <div class="information-card-border"></div>
-                <p class="information-card-description">
-                    this is is some subtext under an illustration or image
-                </p>
+            <div class="information__card">
+                <img class="card__image" src="assets/card-4.jpeg" alt="cat_4">
+                <h3 class="card__description">Kucing lucu</h3>
             </div>
-
         </div>
     </section>
 
-
-    <section class="quotes">
-        <p class="quotes__content">
-            <i>This is an inspiring quote, or a testimonial from customer
-                .Maybe its just filling up space, or maybe people will actually read it. Who knows? All i know is that it looks nice.
-            </i>
-        </p>
-
-        <h3 class="quotes__source">
-            -Thor, God of Thunder
-        </h3>
+    <section class="quote__container">
+        <p class="quote__description">"A cat has absolute emotional honesty: human beings, for one reason or another, may hide their feelings, but a cat does not. They are the silent observers of our evolution, sitting at the intersection of the natural world and the digital frontier, reminding us that even in a world of silicon and steel, the grace of a predator remains unchanged."</p>
+        <h2 class="quote__source">-Gabriel, God of Future Cat</h2>
     </section>
 
-    <section class="cta">
-
-        <div class="cta__container">
+    <section class="cta__container">
+        <div class="cta__box">
             <div class="cta__left">
-                <h2 class="cta__title">Call to Action! It's Time!</h2>
+                <h3 class="cta__title">Call To Action! It's Time!</h3>
                 <p class="cta__description">Sign up for our product by clicking that button right over there!</p>
             </div>
             <div class="cta__right">
-                <button class="cta__right-button">Sign up</button>
+                <button class="cta__button">Sign Up</button>
             </div>
         </div>
     </section>
 
-    <footer class="footer">
-        <p class="footer__copyright">Copyright © The Odin Project 2021</p>
+    <footer class="footer__container">
+        <p>Copyright © Gabriel Satya Aditya 2024</p>
     </footer>
 </body>
 </html>
